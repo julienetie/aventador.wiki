@@ -30,3 +30,9 @@ Aventador.e.menuBar(({write}) => {
     console.log('Element is absent');
 });
 ```
+
+Get unique id by given names.
+
+```javascript
+Aventador.e.menuBar.queryId('first-second') // An array of Ids that start with first-second-?
+```
