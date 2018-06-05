@@ -42,11 +42,10 @@ Aventador.e.menuBar(({write}) => {
 });
 ```
 
-
 Get unique id by given names.
 
 ```javascript
-Aventador.e.menuBar.queryId('first-second') // An array of Ids that start with first-second-?
+Aventador.e.menuBar.queryId('first-second') // An array of Ids that start with "first-second ?"
 ```
 Optimised reads
 
@@ -124,19 +123,34 @@ Change the layer level of an element using a transition.
 ```javascript
 Aventador.e.menu.elevate(style, zIndex, callback);
 ```
+(vanilla) Custom unique ids
+```javascript
+const fruits = ['apple','banana','pear'];
+`some-id ${fruits[i]}`; // This is too simple for an API 
+```
+Unique Ids: Treated similar to classes.
+```javascript
+import {id} from Aventador;
+`some-id ${id(<prefix>, <suffix>)}`; // Optional prefix and suffix separated by a space.
+```
+
+Toggle a data attribute without a value.
+```javascript
+Aventador.e.menu.dataToggle('hello-world') // Toggles   'hello-world' and removes.
+```
+
+
+
+
 Remaining:
 
 ```javascript 
 
-Aventador.id() // unique Id until page refresh , postfix is optional
-Aventador.id.abc(i) // creates capital letter based id prefixes via increment,  
-['one','two','three'][i] // creates named postfixes  
+Aventador.abc(i) // creates capital letter based id prefixes via increment,  
 Aventador.e.menu.data.currency // get Dataset
 Aventador.e.menu.data.currency = 'gbp' // Set dataset
 Aventador.e.menu.data.currency = null // remove dataset
-Aventador.e.menu.dataToggle('currency') // Toggle attribute only (no value) 
+
 Aventador.e.menu.dataCycle('currency', 'valA', 'valB', 'valC') // cycle though values 
 Aventador.e.menu.getDecendants('.some-selector') // An array of decendents to a specific selector
-
-then after a zindex change then a callback.
 ```
