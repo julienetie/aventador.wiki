@@ -139,18 +139,16 @@ Toggle a data attribute without a value.
 Aventador.e.menu.dataToggle('hello-world') // Toggles   'hello-world' and removes.
 ```
 
+Toggle a data attribute without a value.
+```javascript
+Aventador.e.menu.dataCycle('currency', 'valA', 'valB', 'valC') // cycles though values
+```
+ 
 
 
 
 Remaining:
-
 ```javascript 
-
 Aventador.abc(i) // creates capital letter based id prefixes via increment,  
-Aventador.e.menu.data.currency // get Dataset
-Aventador.e.menu.data.currency = 'gbp' // Set dataset
-Aventador.e.menu.data.currency = null // remove dataset
-
-Aventador.e.menu.dataCycle('currency', 'valA', 'valB', 'valC') // cycle though values 
-Aventador.e.menu.getDecendants('.some-selector') // An array of decendents to a specific selector
+Aventador.e.menu.getDecendants('.some-selector') // An array of decedents to a specific selector
 ```
