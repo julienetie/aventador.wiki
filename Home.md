@@ -114,3 +114,18 @@ Get the matching ancestor selector for each element of an array
 ```javascript
 Aventador.eachClosest(arrayOfElements, '.some-selector');
 ```
+
+Remaining:
+
+```javascript 
+
+Aventador.id() // unique Id until page refresh , postfix is optional
+Aventador.id.abc(i) // creates capital letter based id prefixes via increment,  
+['one','two','three'][i] // creates named postfixes  
+Aventador.e.menu.data.currency // get Dataset
+Aventador.e.menu.data.currency = 'gbp' // Set dataset
+Aventador.e.menu.data.currency = null // remove dataset
+Aventador.e.menu.dataToggle('currency') // Toggle attribute only (no value) 
+Aventador.e.menu.dataCycle('currency', 'valA', 'valB', 'valC') // cycle though values 
+Aventador.e.menu.getDecendants('.some-selector') // An array of decendents to a specific selector
+```
