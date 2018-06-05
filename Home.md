@@ -128,4 +128,5 @@ Aventador.e.menu.data.currency = null // remove dataset
 Aventador.e.menu.dataToggle('currency') // Toggle attribute only (no value) 
 Aventador.e.menu.dataCycle('currency', 'valA', 'valB', 'valC') // cycle though values 
 Aventador.e.menu.getDecendants('.some-selector') // An array of decendents to a specific selector
+Aventador.e.menu.zTransition(<e>,{height: '50px'}, 100,'1px solid ease',<callback>)  / Performs a transition then after a zindex change then a callback.
 ```
