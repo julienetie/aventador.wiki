@@ -1,18 +1,29 @@
-## Aventador.read(<callback>)
- Synchronous scheduled DOM reads.
+Optimised reads
 
-### Aventador.write(<callback>)
- Synchronous scheduled DOM writes.
+```javascript
+Aventador.read(() => {}); 
+```
+Optimised writes
 
-### Aventador.kill(<job-ref>)
- Kills a scheduled job. 
+```javascript
+Aventador.write(() => {});
+```
 
+Kills a scheduled job. 
 
-### Aventador.register.menuBar = document.querySelector('.menubar');
+```javascript
+Aventador.kill(<ref>); 
+```
+
 Register an element.
+```javascript
+   Aventador.register.menuBar = document.querySelector('.menubar');
+```
 
 Get Element 
-### Aventador.e.menuBar();
+```javascript
+const menuBar = Aventador.e.menuBar();
+```
 
 Action callback if present
 
@@ -31,8 +42,75 @@ Aventador.e.menuBar(({write}) => {
 });
 ```
 
+
 Get unique id by given names.
 
 ```javascript
 Aventador.e.menuBar.queryId('first-second') // An array of Ids that start with first-second-?
+```
+Optimised reads
+
+```javascript
+Aventador.e.menuBar.read(e => void console.log(e.style.height)) 
+```
+Optimised writes
+
+```javascript
+Aventador.e.menuBar.write(e => void e.style.height = '200px')); 
+```
+
+Kill a read/ write job
+
+```javascript
+Aventador.e.menuBar.kill(<ref>); 
+```
+
+Get children as an Array
+```javascript
+Aventador.e.menuBar.children(); 
+```
+
+Get childNodes as an Array
+```javascript
+Aventador.e.menuBar.childNodes(); 
+```
+
+querySelector as an Array
+```javascript
+Aventador.e.menuBar.query(); 
+```
+
+querySelectorAll as an Array
+```javascript
+Aventador.e.menuBar.queryAll(); 
+```
+
+Get siblings Array
+```javascript
+Aventador.e.menuBar.siblings(); 
+```
+
+Get siblings Key Entries
+```javascript
+Aventador.e.menuBar.siblingsKeys(); 
+```
+
+Get specific ancestor by generation
+```javascript
+Aventador.e.menuBar.ancestor(4); 
+```
+
+Get the nested selector for each element of an array 
+```javascript
+Aventador.queryEach(arrayOfElements, '.some-selector');
+```
+
+Get the nested selectors for all for each element of an array 
+```javascript
+Aventador.queryEachAll(arrayOfElements, '.some-selector');
+```
+
+Get the matching ancestor selector for each element of an array 
+```javascript
+Aventador.eachClosest(arrayOfElements, '.some-selector');
 ```
