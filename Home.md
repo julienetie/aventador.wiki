@@ -233,4 +233,12 @@ Aventador.once.flush('something' + blah);
 // Flush all 
 Aventador.once.flushAll();
 
+// write
+Aventador.write().then();
+Aventador.e.footer.write().then();
+
+// Read
+Aventador.read().then();
+Aventador.e.footer.read().then();
+
 ```
