@@ -241,4 +241,8 @@ Aventador.e.footer.write().then();
 Aventador.read().then();
 Aventador.e.footer.read().then();
 
+// Idle (requestIdleCallbackShim)
+Aventador.idle().then()
+
+
 ```
