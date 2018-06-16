@@ -131,17 +131,20 @@ const fruits = ['apple','banana','pear'];
 Unique Ids: Treated similar to classes.
 ```javascript
 import {id} from Aventador;
-`some-id ${id(<prefix>, <suffix>)}`; // Optional prefix and suffix separated by a space.
+`some-id ${id(<prefix>, <suffix>)}`; 
+// Optional prefix and suffix separated by a space.
 ```
 
 Toggle a data attribute without a value.
 ```javascript
-Aventador.e.menu.dataToggle('hello-world') // Toggles   'hello-world' and removes.
+Aventador.e.menu.dataToggle('hello-world') 
+// Toggles   'hello-world' and removes.
 ```
 
 Toggle a data attribute without a value.
 ```javascript
-Aventador.e.menu.dataCycle('currency', 'valA', 'valB', 'valC') // cycles though values
+Aventador.e.menu.dataCycle('currency', 'valA', 'valB', 'valC') 
+// cycles though values
 ```
  
 
@@ -151,4 +154,19 @@ Remaining:
 ```javascript 
 Aventador.abc(i) // creates capital letter based id prefixes via increment,  
 Aventador.e.menu.getDecendants('.some-selector') // An array of decedents to a specific selector
+
+// afterRender. 
+Aventador.registerRect().menuBar = document.querySelector('.menubar');
+Aventador.registerRect('width','top').menuBar = document.querySelector('.menubar');
+
+// code base.
+Aventador.e.menuBar.rect.width / bottom / top/ left / right / width / height
+
+// afterRender. 
+Aventador.registerCompute().menuBar = document.querySelector('.menubar');
+Aventador.registerCompute('width','top').menuBar = document.querySelector('.menubar');
+
+// code base.
+Aventador.e.menuBar.compute.backgroundColor 
+
 ```
