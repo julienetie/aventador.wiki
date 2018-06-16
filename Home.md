@@ -169,4 +169,63 @@ Aventador.registerCompute('width','top').menuBar = document.querySelector('.menu
 // code base.
 Aventador.e.menuBar.compute.backgroundColor 
 
+
+// Store window dimensions  (afterRender)
+Aventador.storeViewDimensions();
+Aventador.storeViewDimensions('height', 'ratio');
+
+// Get last view dimensions
+Aventador.view.width
+Aventador.view.height
+Aventador.view.ratio
+Aventador.view.orientation
+
+// rem to pixel 
+Aventador.r.px(1) // 16
+Aventador.r.PX(1) // '16px'
+Aventador.r.PX('1rem') // '16px'
+
+// pixel to rem 
+Aventador.px.r(16) // 1
+Aventador.px.R(16)  // '1rem'
+Aventador.px.R('16px')  // '1rem'
+
+// Percent to px  (Uses last window dimension to calculate pixels)
+Aventador.pc.px(20)  // 1920 / 100 * 20 = 184
+Aventador.pc.PX(20)  // '184px';
+Aventador.pc.PX('20%')  // '184px';
+
+// Percent to rem  (Uses last window dimension to calculate rem)
+Aventador.pc.r(20)  // 1920 / 100 * 20 /16  = 24
+Aventador.pc.R(20)  // '24rem';
+Aventador.pc.R('20%')  // '24rem';
+
+// Pixel to percent  (Uses last window dimension to calculate rem)
+Aventador.px.pc(100)  // 5
+Aventador.px.PC(20)  // '5%';
+Aventador.px.PC('20px')  // '5%';
+
+// Rem to percent  (Uses last window dimension to calculate rem)
+Aventador.r.pc(4.8)  // 5
+Aventador.r.PC(4.8)  // '5%';
+Aventador.r.PC('4.8rem')  // '5%';
+
+// Delay using request Animation Frame
+Aventador.delay
+
+// Debounce using request Animation Frame
+Aventador.debounce
+
+// Throttle using request Animation Frame
+Aventador.throttle
+
+// once 
+Aventador.once('something' + blah); 
+
+// Flush once
+Aventador.once.flush('something' + blah);
+
+// Flush all 
+Aventador.once.flushAll();
+
 ```
