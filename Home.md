@@ -163,7 +163,6 @@ Aventador.registerRect('width','top').menuBar = document.querySelector('.menubar
 Aventador.e.menuBar.rect.width / bottom / top/ left / right / width / height
 
 // afterRender. 
-Aventador.registerCompute().menuBar = document.querySelector('.menubar');
 Aventador.registerCompute('width','top').menuBar = document.querySelector('.menubar');
 
 // code base.
