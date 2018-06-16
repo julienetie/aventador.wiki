@@ -168,6 +168,12 @@ Aventador.registerCompute('width','top').menuBar = document.querySelector('.menu
 // code base.
 Aventador.e.menuBar.compute.backgroundColor 
 
+// afterRender.  only stored once and cached 
+Aventador.registerDefaultCompute('width','top').menuBar = document.querySelector('.menubar');
+
+// code base.
+Aventador.e.menuBar.defaultCompute.backgroundColor 
+
 
 // Store window dimensions  (afterRender)
 Aventador.storeViewDimensions();
