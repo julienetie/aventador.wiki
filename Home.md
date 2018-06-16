@@ -209,6 +209,12 @@ Aventador.r.pc(4.8)  // 5
 Aventador.r.PC(4.8)  // '5%';
 Aventador.r.PC('4.8rem')  // '5%';
 
+// all above 
+Aventador.xxx(4.843654654,3)  // 4.843;
+Aventador.xxx(4.843654654,'3.ceil')  // 4.844;
+Aventador.xxx(4.843654654,'3.floor')  // 4.84;
+
+
 // Delay using request Animation Frame
 Aventador.delay
 
